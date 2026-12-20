@@ -10,14 +10,15 @@
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="./Build/style-49975a713a1a39ed.css">
 
+<link rel="preload" href="./Build/game-b2b0e1d5c8f86204.js" as="script">
 </head>
 <body class="curtain">
 <div id="chronicle">
- <img id="panorama" src="./Build/cover-cf28700b81d5e4d9.webp" alt="">
+ <img id="panorama" src="./Build/cover-b58626636730c541.webp" alt="">
  <div id="fireflies" aria-hidden="true"></div>
  <div id="volume"><span class="overline">Серебряный брод</span><p>Разворачиваем карту…</p></div>
 </div>
-<div hidden><img id="echo" src="./Build/echo-0b0ddd5a89dbbdd5.webp" alt=""><img id="castle" src="./Build/castle-4817555ad35afd8e.webp" alt=""><img id="riders" src="./Build/riders-52632775de0ff320.webp" alt=""><img id="troops" src="./Build/troops-5f29dbb30d18f8b8.webp" alt=""><img id="valley" src="./Build/valley-9f6bd0e6ff5317f6.webp" alt=""><img id="village" src="./Build/village-ecc8c9ace8ae51f7.webp" alt=""><img id="woods" src="./Build/woods-a57513406fa53da5.webp" alt=""><img id="people" src="./Build/people-0052bfca8a227c6a.webp" alt=""><img id="items" src="./Build/items-a5f6989c98b8b79c.webp" alt=""><img id="stones" src="./Build/bridge-c0c4383ce8fbf2e3.webp" alt=""><img id="walk" src="./Build/walk-11ff5d40b05bf27f.webp" alt=""><img id="front" src="./Build/front-72ce6c488cd3d54c.webp" alt=""><img id="crew" src="./Build/crew-d516f683b07509b7.webp" alt=""><img id="mine" src="./Build/harvest-f7557dc7029ddc3c.webp" alt=""><img id="hoist" src="./Build/hoist-3ee184ca338b53a5.webp" alt=""><img id="trade" src="./Build/trade-93b7a966eee5a553.webp" alt=""></div>
+<div hidden><img id="echo" src="./Build/echo-284f90d8d786fe61.webp" alt=""><img id="castle" src="./Build/castle-6dcf7fc43bd9ba9e.webp" alt=""><img id="riders" src="./Build/riders-cfde0704f2777ed0.webp" alt=""><img id="troops" src="./Build/troops-f59ee2cdc102c295.webp" alt=""><img id="valley" src="./Build/valley-bf1a989d56cd2b8d.webp" alt=""><img id="village" src="./Build/village-ba39b9a32dcec32a.webp" alt=""><img id="woods" src="./Build/woods-aabe557dbc3061f8.webp" alt=""><img id="people" src="./Build/people-a98371ed16988955.webp" alt=""><img id="items" src="./Build/items-f360dcc3b6999789.webp" alt=""><img id="stones" src="./Build/bridge-6f571f8a35afe481.webp" alt=""><img id="walk" src="./Build/walk-a5fc3e558aacd9e0.webp" alt=""><img id="front" src="./Build/front-f4ca5698b04e95a3.webp" alt=""><img id="crew" src="./Build/crew-3af735b1f74fb549.webp" alt=""><img id="mine" src="./Build/harvest-51311bdedb4ec2e7.webp" alt=""><img id="hoist" src="./Build/hoist-2c4790c731902a68.webp" alt=""><img id="trade" src="./Build/trade-eba369db8c4cc63a.webp" alt=""></div>
 <aside>
  <div id="brand"><canvas id="arms" width="104" height="104"></canvas><h1>Серебряный<br><span>брод</span></h1></div>
  <div class="frame"><canvas width="480" height="264" id="mini" aria-label="Мини-карта" title="Щёлкните для перехода к месту"></canvas></div>
@@ -51,5 +52,6 @@
 </main>
 <div id="tip" hidden></div>
 <dialog id="modal"><div id="body"></div><div id="buttons"></div></dialog>
+<script>(()=>{const list=Array.from(document.images),text=document.querySelector('#volume p');let n=0;function show(){if(text.isConnected)text.textContent=n===list.length?'Разворачиваем карту…':'Грузим долину · '+n+' из '+list.length}function loaded(){n++;show()}for(const img of list){if(img.complete&&img.naturalWidth)loaded();else img.addEventListener('load',loaded,{once:true})}show()})();</script>
 <script src="./Build/game-b2b0e1d5c8f86204.js"></script>
 </body></html>
