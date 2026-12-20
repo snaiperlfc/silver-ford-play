@@ -4,13 +4,13 @@
 <title>Серебряный брод · Хроники долины</title>
 <meta name="description" content="Четыре главы стратегии в реальном времени. Наладьте жизнь у реки, обучите дружину и проведите обоз к замку за перевалом.">
 <meta name="theme-color" content="#14221d">
-<meta name="version" content="0.6.0">
+<meta name="version" content="0.6.1">
 <meta property="og:title" content="Серебряный брод · Хроники долины">
 <meta property="og:description" content="Четыре главы стратегии в реальном времени. Наладьте жизнь у реки, обучите дружину и проведите обоз к замку за перевалом.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="./Build/style-49975a713a1a39ed.css">
+<link rel="stylesheet" href="./Build/style-a2dbeedae11d68a0.css">
 
-<link rel="preload" href="./Build/game-b2b0e1d5c8f86204.js" as="script">
+<link rel="preload" href="./Build/game-0519291784341caf.js" as="script">
 </head>
 <body class="curtain">
 <div id="chronicle">
@@ -52,6 +52,29 @@
 </main>
 <div id="tip" hidden></div>
 <dialog id="modal"><div id="body"></div><div id="buttons"></div></dialog>
+<dialog id="duel" aria-label="Поединок копейщика и всадника">
+ <div class="arena">
+  <canvas id="duelView" aria-label="Замедленный повтор поединка на северном тракте"></canvas>
+  <div class="duelScore">
+   <div><b>Копейщик</b><span id="spearHP"></span><i><em id="spearLife"></em></i></div>
+   <div><b>Всадник</b><span id="horseHP"></span><i><em id="horseLife"></em></i></div>
+  </div>
+  <button id="duelSound" title="Звуки игры (M)" aria-label="Звуки игры"></button>
+  <button id="leaveDuel" aria-label="Закрыть поединок" title="Вернуться (Esc)">×</button>
+  <div id="blow"></div>
+ </div>
+ <div class="replay">
+  <div class="tape"><div id="marks"></div><input id="scrub" aria-label="Момент поединка" type="range" min="0" max="110" step="1" value="0"></div>
+  <div class="controls">
+   <button id="repeatDuel" title="С начала" aria-label="С начала">↺</button>
+   <button id="playDuel">Пауза</button>
+   <button id="nextFrame" title="Вперёд на один кадр" aria-label="Следующий кадр">▸│</button>
+   <output id="duelTime" for="scrub"></output>
+   <button id="lastHit">Последний удар</button>
+   <button id="pace" aria-label="Сменить скорость">0,5×</button>
+  </div>
+ </div>
+</dialog>
 <script>(()=>{const list=Array.from(document.images),text=document.querySelector('#volume p');let n=0;function show(){if(text.isConnected)text.textContent=n===list.length?'Разворачиваем карту…':'Грузим долину · '+n+' из '+list.length}function loaded(){n++;show()}for(const img of list){if(img.complete&&img.naturalWidth)loaded();else img.addEventListener('load',loaded,{once:true})}show()})();</script>
-<script src="./Build/game-b2b0e1d5c8f86204.js"></script>
+<script src="./Build/game-0519291784341caf.js"></script>
 </body></html>
