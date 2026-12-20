@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Серебряный брод · Обоз для заставы</title>
+<meta name="description" content="Постройте деревню, проложите дороги и проведите хлебный обоз через осаждённый брод. Стратегия в реальном времени для браузера.">
+<meta name="theme-color" content="#14221d">
+<meta name="version" content="0.4.0">
+<meta property="og:title" content="Серебряный брод · Обоз для заставы">
+<meta property="og:description" content="Постройте деревню, проложите дороги и проведите хлебный обоз через осаждённый брод. Стратегия в реальном времени для браузера.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./Build/style-202837f5212dcca6.css">
+</head>
+<body>
+<div hidden><img id="village" src="./Build/village-ecc8c9ace8ae51f7.webp" alt=""><img id="woods" src="./Build/woods-a57513406fa53da5.webp" alt=""><img id="people" src="./Build/people-0052bfca8a227c6a.webp" alt=""><img id="items" src="./Build/items-a5f6989c98b8b79c.webp" alt=""><img id="stones" src="./Build/bridge-c0c4383ce8fbf2e3.webp" alt=""><img id="walk" src="./Build/walk-11ff5d40b05bf27f.webp" alt=""><img id="front" src="./Build/front-72ce6c488cd3d54c.webp" alt=""><img id="crew" src="./Build/crew-d516f683b07509b7.webp" alt=""><img id="mine" src="./Build/harvest-f7557dc7029ddc3c.webp" alt=""><img id="hoist" src="./Build/hoist-3ee184ca338b53a5.webp" alt=""><img id="trade" src="./Build/trade-93b7a966eee5a553.webp" alt=""></div>
+<aside>
+ <div id="brand"><canvas id="arms" width="104" height="104"></canvas><h1>Серебряный<br><span>брод</span></h1></div>
+ <div class="frame"><canvas width="480" height="264" id="mini" aria-label="Мини-карта" title="Щёлкните для перехода к месту"></canvas></div>
+ <section id="quest"><div class="kicker"><i></i>Задание<i></i></div><h2>Обоз для заставы</h2>
+  <div id="check"></div><p id="guide"></p>
+ </section>
+ <div class="seam"></div>
+ <section id="focus"><div id="details"></div><div id="options"></div></section>
+ <div id="lower"><button data-act="help" title="Как играть (H)">Справка</button><button id="sound" data-act="sound" title="Звуки игры (M)" aria-label="Звуки игры"></button><button data-act="reset" title="Начать уровень сначала" aria-label="Начать заново">
+ <svg viewBox="0 0 24 24"><path d="M4 10a8.6 8.6 0 1 1 1 7M4 4v6h6"/></svg></button></div>
+</aside>
+<main>
+ <header><div id="stock"></div><div id="clock"><time>00:00</time><button data-act="pause" id="pause" title="Пауза (пробел)" aria-label="Пауза"></button><button id="speed" data-act="speed" title="Скорость (X)">1×</button></div></header>
+ <div id="scene">
+  <canvas id="map" aria-label="Поле игры" tabindex="0"></canvas>
+  <div id="vignette"></div>
+  <div id="survey" hidden></div>
+  <div id="craftBar">
+   <button id="build" data-act="catalog" title="Строительство (C)" aria-pressed="false">Строить</button>
+   <button id="book" data-act="book" title="Ремёсла и запасы (B)">Ремёсла</button>
+   <button id="roads" data-act="roads" title="Проложить дорогу (R)" aria-pressed="false">Дороги</button>
+  </div>
+  <button id="raid" data-act="raid" title="Показать северную дорогу"></button>
+  <div id="notify" role="status" hidden></div>
+  <div id="zoom"><button data-act="minus" aria-label="Отдалить">−</button><button data-act="home" title="Вся карта (0)" id="scale">100%</button><button data-act="plus" aria-label="Приблизить">+</button></div>
+  <div id="screenPause" hidden>Пауза</div>
+  <div id="loading">Серебряный брод<span>Готовим переправу…</span></div>
+ </div>
+ <footer id="actions"></footer>
+</main>
+<div id="tip" hidden></div>
+<dialog id="modal"><div id="body"></div><div id="buttons"></div></dialog>
+<script src="./Build/game-d895c7ad452818b4.js"></script>
+</body></html>
